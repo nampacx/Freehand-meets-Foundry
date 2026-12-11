@@ -1,0 +1,6 @@
+name: freehand-meets-foundry
+metadata:
+  template: freehand-meets-foundry
+infra:
+  provider: bicep
+  path: infra
